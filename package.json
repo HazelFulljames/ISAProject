@@ -1,0 +1,19 @@
+{
+  "name": "object-speaker",
+  "version": "2.0.0",
+  "description": "Detects the object in front of your camera (on the server) and reads its name aloud.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@tensorflow-models/coco-ssd": "^2.2.3",
+    "@tensorflow/tfjs": "^4.22.0",
+    "@tensorflow/tfjs-backend-wasm": "^4.22.0",
+    "jpeg-js": "^0.4.4"
+  },
+  "license": "MIT"
+}
